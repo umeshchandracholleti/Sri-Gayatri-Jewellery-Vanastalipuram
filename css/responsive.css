@@ -1,0 +1,8 @@
+.container { max-width: 1200px; }
+
+@media (max-width: 576px) {
+  .hero-content h1, .page-hero h1 { font-size: 2.1rem; }
+  .section-title { font-size: 1.6rem; }
+  .cta-card { padding: 2rem 1rem; }
+  .floating-btn { width: 48px; height: 48px; }
+}
